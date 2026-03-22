@@ -1,0 +1,82 @@
+{
+  "HTML": [
+    {
+      "id": "h1",
+      "question": "What is the purpose of the <!DOCTYPE html> declaration?",
+      "hint": "Think about how browsers decide which rendering engine to use.",
+      "answer": "The <!DOCTYPE html> declaration is an instruction to the web browser about what version of HTML the page is written in. This ensures that the browser parses the document correctly and renders it in 'standards mode' rather than 'quirks mode'."
+    },
+    {
+      "id": "h2",
+      "question": "Explain the difference between a <div> and a <span>.",
+      "hint": "Consider their default display properties.",
+      "answer": "A <div> is a block-level element, which means it starts on a new line and takes up the full width available. A <span> is an inline element, which only takes up as much width as necessary and does not start on a new line."
+    },
+    {
+      "id": "h3",
+      "question": "What are semantic HTML tags and why are they important?",
+      "hint": "Think about accessibility and SEO.",
+      "answer": "Semantic HTML tags (like <header>, <article>, <section>) provide meaning to the web page's structure rather than just defining its appearance. They are crucial for accessibility (screen readers), SEO (search engines understand content better), and code maintainability."
+    }
+  ],
+  "CSS": [
+    {
+      "id": "c1",
+      "question": "What is the CSS Box Model?",
+      "hint": "Every element is a rectangular box.",
+      "answer": "The CSS Box Model is the foundation of design and layout. It consists of four parts: Content (the text/images), Padding (space around content), Border (around padding), and Margin (space outside the border)."
+    },
+    {
+      "id": "c2",
+      "question": "Explain the difference between 'flexbox' and 'grid'.",
+      "hint": "Think about dimensions (1D vs 2D).",
+      "answer": "Flexbox is primarily designed for 1-dimensional layouts (either a row or a column). CSS Grid is designed for 2-dimensional layouts (both rows and columns simultaneously). Flexbox is great for alignment and distribution, while Grid is better for complex structures."
+    },
+    {
+      "id": "c3",
+      "question": "What is 'specificity' in CSS?",
+      "hint": "How does the browser decide which rule wins?",
+      "answer": "Specificity is the algorithm used by browsers to determine which CSS property values are most relevant to an element and, therefore, should be applied. It is calculated based on the types of selectors used (inline styles > IDs > classes/attributes > elements)."
+    }
+  ],
+  "JavaScript": [
+    {
+      "id": "j1",
+      "question": "What is 'Hoisting' in JavaScript?",
+      "hint": "Think about variable and function declarations before execution.",
+      "answer": "Hoisting is a JavaScript mechanism where variables and function declarations are moved to the top of their containing scope during the compilation phase, before code execution. However, only the declarations are hoisted, not initializations (except for functions)."
+    },
+    {
+      "id": "j2",
+      "question": "Explain the difference between '==' and '==='.",
+      "hint": "One performs type conversion, the other doesn't.",
+      "answer": "The double equals (==) is an equality operator that performs type coercion if the types are different. The triple equals (===) is a strict equality operator that checks both value and type without coercion."
+    },
+    {
+      "id": "j3",
+      "question": "What is a Closure in JavaScript?",
+      "hint": "Functions within functions remembering their environment.",
+      "answer": "A closure is a function that has access to its outer function's scope even after the outer function has finished executing. It's essentially a function bundled together with its lexical environment."
+    }
+  ],
+  "React": [
+    {
+      "id": "r1",
+      "question": "What is the Virtual DOM?",
+      "hint": "A lightweight copy of the real thing.",
+      "answer": "The Virtual DOM is a lightweight, in-memory representation of the real DOM. When state changes, React updates the Virtual DOM first, compares it with the previous version (diffing), and then only updates the necessary parts of the real DOM (reconciliation)."
+    },
+    {
+      "id": "r2",
+      "question": "What are React Hooks?",
+      "hint": "They allow functional components to have state.",
+      "answer": "Hooks are functions that let you 'hook into' React state and lifecycle features from function components. They were introduced in React 16.8 to allow state management without writing classes (e.g., useState, useEffect)."
+    },
+    {
+      "id": "r3",
+      "question": "Explain the difference between Props and State.",
+      "hint": "One is passed down, the other is managed internally.",
+      "answer": "Props (short for properties) are read-only and passed from a parent component to a child. State is managed within the component itself and can change over time, triggering a re-render."
+    }
+  ]
+}
